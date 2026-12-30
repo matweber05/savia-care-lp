@@ -37,7 +37,7 @@ function Gallery({ category, product }: { category: Category; product: Product }
           </button>
         ))}
       </div>
-      {!product.photos?.length && <p className="mt-3 text-xs text-navy-900/55">{view.label}. Imagem ilustrativa; o modelo entregue pode ser diferente. Peça fotos pelo WhatsApp.</p>}
+      {!product.photos?.length && <p className="mt-3 text-xs text-navy-900/55">{view.label}. Imagem ilustrativa; o modelo disponível pode ser diferente. Peça fotos pelo WhatsApp.</p>}
     </div>
   )
 }
@@ -47,7 +47,7 @@ export default function ProductPage() {
   const category = findCategory(params.category)
   const product = category?.products.find((p) => p.slug === params.product)
   if (!category || !product) return <NotFound />
-  const contact = whatsappLink(`Olá! Tenho interesse em: ${product.name}. Pode me passar informações?`)
+  const contact = whatsappLink(`Olá! Gostaria de informações sobre a locação de: ${product.name}.`)
 
   return (
     <article className="py-10 sm:py-16">
@@ -60,7 +60,7 @@ export default function ProductPage() {
           <div>
             <h1 className="text-3xl font-semibold sm:text-4xl">{product.name}</h1>
             <p className="mt-4 text-lg text-navy-900/70">{product.summary}</p>
-            <Button asChild size="lg" variant="dark" className="mt-7 w-full sm:w-auto"><a href={contact} target="_blank" rel="noreferrer"><MessageCircle /> Consultar pelo WhatsApp</a></Button>
+            <Button asChild size="lg" variant="dark" className="mt-7 w-full sm:w-auto"><a href={contact} target="_blank" rel="noreferrer"><MessageCircle /> Solicitar informações</a></Button>
 
             <h2 className="mt-10 font-semibold">Características</h2>
             <ul className="mt-3 space-y-2">
@@ -69,7 +69,7 @@ export default function ProductPage() {
 
             <h2 className="mt-10 font-semibold">Dimensões e informações comerciais</h2>
             <dl className="mt-3 divide-y divide-navy-900/10 border-y border-navy-900/10 text-sm">
-              {[...product.specs, { label: 'Preço, disponibilidade e entrega', value: 'Sob consulta' }].map((s) => (
+              {[...product.specs, { label: 'Valor da locação, disponibilidade e entrega', value: 'Sob consulta' }].map((s) => (
                 <div key={s.label} className="flex justify-between gap-4 py-3"><dt className="text-navy-900/60">{s.label}</dt><dd className="text-right font-medium">{s.value}</dd></div>
               ))}
             </dl>

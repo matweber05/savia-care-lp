@@ -16,7 +16,7 @@ export function ContactForm() {
     const data = new FormData(e.currentTarget)
     const value = (key: string) => String(data.get(key) ?? '').trim()
     const details = value('details')
-    setMessage(`Olá! Meu nome é ${value('name')}.\nTenho interesse em: ${value('equipment')}.${details ? `\n${details}` : ''}`)
+    setMessage(`Olá! Meu nome é ${value('name')}.\nGostaria de informações sobre locação: ${value('equipment')}.${details ? `\n${details}` : ''}`)
     setReview(true)
   }
 

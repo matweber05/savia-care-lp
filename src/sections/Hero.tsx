@@ -24,11 +24,11 @@ export function Hero() {
       <div className="shell grid items-center gap-8 py-12 lg:min-h-[640px] lg:grid-cols-2 lg:py-16">
         <div>
           <p className="text-xs font-bold uppercase tracking-[0.22em] text-brand-green">Cuidado domiciliar</p>
-          <h1 className="mt-4 text-4xl font-semibold leading-[1.1] sm:text-5xl lg:text-6xl">
-            Cuidar em casa com mais <span className="text-gradient">segurança e conforto</span>
+          <h1 className="mt-4 text-4xl font-semibold leading-[1.1] sm:text-5xl lg:text-[3.4rem]">
+            Cuidado em casa. <span className="text-gradient">Tranquilidade em cada etapa.</span>
           </h1>
           <p className="mt-5 max-w-lg text-lg leading-relaxed text-white/70">
-            A SAVIA Care ajuda famílias e cuidadores a escolher equipamentos de mobilidade e apoio para a rotina em casa.
+            A SAVIA Care aluga equipamentos de mobilidade e apoio e orienta famílias e cuidadores na escolha.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <Button asChild size="lg"><Link to="/#equipamentos">Conhecer equipamentos <ArrowRight /></Link></Button>

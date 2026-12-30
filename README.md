@@ -14,7 +14,7 @@ npm run preview
 | O quê | Arquivo |
 | --- | --- |
 | Produtos e categorias | `src/config/catalog.ts` |
-| WhatsApp, menu, depoimentos | `src/config/site.ts` |
+| WhatsApp, menu, perguntas frequentes | `src/config/site.ts` |
 | Textos das seções | `src/sections/` |
 | Marca (derivados do logo) | `brand/` + `node scripts/brand-assets.mjs` |
 

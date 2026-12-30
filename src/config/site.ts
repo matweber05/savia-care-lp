@@ -1,7 +1,7 @@
 export const site = {
   name: 'SAVIA Care',
   signature: 'Uma empresa do grupo WEBER',
-  description: 'Equipamentos para cuidado domiciliar com atendimento consultivo: cadeiras de rodas, de banho e sanitárias, andadores, muletas e bengalas.',
+  description: 'Locação de equipamentos para cuidado domiciliar com atendimento consultivo: cadeiras de rodas, de banho e sanitárias, andadores, muletas e bengalas.',
   whatsapp: '5511979594378',
   whatsappDisplay: '(11) 97959-4378',
 }
@@ -12,9 +12,17 @@ export const whatsappLink = (message = 'Olá! Gostaria de falar com um especiali
 export const nav = [
   { label: 'Equipamentos', to: '/#equipamentos' },
   { label: 'Quem somos', to: '/#quem-somos' },
-  { label: 'Cuidado e preparo', to: '/#cuidado' },
+  { label: 'Nosso compromisso', to: '/#compromisso' },
   { label: 'Atendimento', to: '/#atendimento' },
+  { label: 'Dúvidas', to: '/#duvidas' },
 ]
 
-/** Adicione somente avaliações reais e com autorização de publicação. */
-export const testimonials: { name: string; text: string; context?: string }[] = []
+/** Não prometa prazos, áreas de entrega ou condições antes de confirmados na operação. */
+export const faq = [
+  { question: 'Quais equipamentos estão disponíveis?', answer: 'Trabalhamos com cadeiras de rodas, cadeiras de banho, andadores, muletas, cadeiras sanitárias e bengalas. A disponibilidade de cada modelo é confirmada no atendimento.' },
+  { question: 'Como solicito uma locação?', answer: 'Fale com a gente pelo WhatsApp ou preencha o formulário desta página. Conte qual equipamento procura, quem vai usar e por quanto tempo.' },
+  { question: 'Não sei qual equipamento escolher. Vocês ajudam?', answer: 'Sim. Orientamos sobre modelos e medidas a partir da sua rotina e do espaço da casa. Essa orientação não substitui a avaliação de um profissional de saúde.' },
+  { question: 'Qual é o valor e o período mínimo de locação?', answer: 'Dependem do equipamento e do tempo de uso. Consulte as condições atuais pelo WhatsApp antes de contratar.' },
+  { question: 'Vocês entregam na minha região?', answer: 'Envie seu bairro e cidade pelo WhatsApp para confirmarmos as opções de entrega e retirada.' },
+  { question: 'Como os equipamentos são preparados?', answer: 'Damos atenção à higienização, à inspeção e à preparação antes de cada locação. Se quiser detalhes sobre um equipamento específico, pergunte à nossa equipe.' },
+]

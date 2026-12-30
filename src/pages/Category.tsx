@@ -1,9 +1,10 @@
-import { ArrowRight } from 'lucide-react'
+import { ArrowRight, MessageCircle } from 'lucide-react'
 import { Link, useParams } from 'react-router-dom'
 import { ProductArt } from '@/components/ProductArt'
 import { Heading } from '@/components/Section'
 import { Button } from '@/components/ui/button'
 import { categories, categoryPath, findCategory, productPath } from '@/config/catalog'
+import { whatsappLink } from '@/config/site'
 import { cn } from '@/lib/utils'
 import NotFound from './NotFound'
 
@@ -28,7 +29,10 @@ export default function CategoryPage() {
               <div className="flex flex-col items-start justify-center p-7 sm:p-10">
                 <h2 className="text-2xl font-semibold">{p.name}</h2>
                 <p className="mt-3 text-navy-900/65">{p.summary}</p>
-                <Button asChild variant="dark" className="mt-6"><Link to={productPath(category, p)}>Ver detalhes <ArrowRight /></Link></Button>
+                <div className="mt-6 flex flex-wrap gap-3">
+                  <Button asChild variant="dark"><Link to={productPath(category, p)}>Ver detalhes <ArrowRight /></Link></Button>
+                  <Button asChild><a href={whatsappLink(`Olá! Gostaria de informações sobre a locação de: ${p.name}.`)} target="_blank" rel="noreferrer"><MessageCircle /> Solicitar informações</a></Button>
+                </div>
               </div>
             </li>
           ))}

@@ -91,7 +91,7 @@ export const categories: Category[] = [
         summary: 'Muleta com apoio de antebraço e empunhadura.',
         features: ['Apoio de antebraço', 'Regulagem de altura', 'Ponteira antiderrapante'],
         choose: ['Será usada uma muleta ou um par?', 'Qual a altura de quem vai usar?', 'Há indicação profissional sobre o tipo de apoio?'],
-        specs: commercial('Faixa de altura', 'Capacidade de peso', 'Venda em par ou unidade'),
+        specs: commercial('Faixa de altura', 'Capacidade de peso', 'Locação em par ou unidade'),
       },
     ],
   },
